@@ -1,0 +1,14 @@
+E:\git\readnumber\bin\Debug\net10.0\readnumber.exe
+E:\git\readnumber\bin\Debug\net10.0\readnumber.deps.json
+E:\git\readnumber\bin\Debug\net10.0\readnumber.runtimeconfig.json
+E:\git\readnumber\bin\Debug\net10.0\readnumber.dll
+E:\git\readnumber\bin\Debug\net10.0\readnumber.pdb
+E:\git\readnumber\obj\Debug\net10.0\readnumber.GeneratedMSBuildEditorConfig.editorconfig
+E:\git\readnumber\obj\Debug\net10.0\readnumber.AssemblyInfoInputs.cache
+E:\git\readnumber\obj\Debug\net10.0\readnumber.AssemblyInfo.cs
+E:\git\readnumber\obj\Debug\net10.0\readnumber.csproj.CoreCompileInputs.cache
+E:\git\readnumber\obj\Debug\net10.0\readnumber.dll
+E:\git\readnumber\obj\Debug\net10.0\refint\readnumber.dll
+E:\git\readnumber\obj\Debug\net10.0\readnumber.pdb
+E:\git\readnumber\obj\Debug\net10.0\readnumber.genruntimeconfig.cache
+E:\git\readnumber\obj\Debug\net10.0\ref\readnumber.dll
